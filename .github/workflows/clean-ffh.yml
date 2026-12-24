@@ -1,0 +1,32 @@
+name: Clean FFHandball pools
+on:
+  push:
+    paths:
+      - 'scripts/clean_ffh.py'
+      - '.github/workflows/clean-ffh.yml'
+  workflow_dispatch:
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download source import artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run download 51614148811 --repo "${{ github.repository }}" --name ffh-import --dir .
+      - name: Inspect source files
+        run: ls -lah && test -f ffh-candidate-data.json
+      - name: Clean pools
+        run: python3 scripts/clean_ffh.py
+      - name: Archive cleaned data and audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ffh-cleaned
+          path: |
+            ffh-clean-data.json
+            ffh-clean-report.json
+          if-no-files-found: warn
