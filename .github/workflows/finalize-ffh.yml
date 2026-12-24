@@ -1,0 +1,27 @@
+name: Finalize FFHandball pools
+on:
+  push:
+    paths:
+      - 'scripts/finalize_ffh.py'
+      - '.github/workflows/finalize-ffh.yml'
+  workflow_dispatch:
+jobs:
+  finalize:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 51614148811 --name ffh-import --dir .
+          gh run download 51634915882 --name ffh-reviewed --dir .
+      - run: python3 scripts/finalize_ffh.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ffh-final
+          path: |
+            ffh-final-data.json
+            ffh-final-report.json
