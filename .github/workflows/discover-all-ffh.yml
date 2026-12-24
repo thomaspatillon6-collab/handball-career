@@ -1,0 +1,23 @@
+name: Discover all FFHandball pools
+on:
+  push:
+    paths:
+      - 'scripts/discover_all_ffh.py'
+      - '.github/workflows/discover-all-ffh.yml'
+  workflow_dispatch:
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install playwright beautifulsoup4
+      - run: playwright install --with-deps chromium
+      - run: timeout 300m python scripts/discover_all_ffh.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ffh-full-discovery
+          path: |
+            ffh-full-candidates.json
+            ffh-full-audit.json
