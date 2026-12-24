@@ -3342,7 +3342,8 @@
         "club": "EGUILLES CLUB OMNISPORTS",
         "rank": 1
       }
-    ]
+    ],
+    "pool_name": "Poule A"
   },
   {
     "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/2eme-division-masculine-territoriale-32515/poule-190937/classements/",
@@ -3382,7 +3383,8 @@
         "club": "PELIC'HAND CLUB",
         "rank": 1
       }
-    ]
+    ],
+    "pool_name": "Poule A"
   },
   {
     "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/1re-division-masculine-30624/poule-195054/classements/",
@@ -6312,7 +6314,8 @@
         "club": "MARSEILLE NORD HANDBALL",
         "rank": 1
       }
-    ]
+    ],
+    "pool_name": "Poule C"
   },
   {
     "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/2eme-division-masculine-territoriale-32515/poule-190938/classements/",
@@ -6352,7 +6355,8 @@
         "club": "HANDBALL CLUB ARLESIEN",
         "rank": 1
       }
-    ]
+    ],
+    "pool_name": "Poule B"
   },
   {
     "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/m18-ans-masculin-excellence-aura-30502/poule-203313/classements/",
@@ -8553,5 +8557,87 @@
         "rank": 1
       }
     ]
+  },
+  {
+    "pool_id": "poule-190935",
+    "championship": "1ere-division-masculine-territoriale-32514",
+    "territory": "o-comite-des-bouches-du-rhone-43",
+    "level": "departemental",
+    "title": "Classement - 1ERE DIVISION MASCULINE TERRITORIALE",
+    "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/1ere-division-masculine-territoriale-32514/poule-190935/classements/",
+    "teams": [
+      {
+        "name": "BVHC PEYROLLAIS",
+        "club": "BVHC PEYROLLAIS",
+        "rank": 1
+      },
+      {
+        "name": "VAL DURANCE HANDBALL",
+        "club": "VAL DURANCE HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "HANDBALL SAINT MARTINOIS",
+        "club": "HANDBALL SAINT MARTINOIS",
+        "rank": 1
+      },
+      {
+        "name": "HANDBALL COTE BLEUE",
+        "club": "HANDBALL COTE BLEUE",
+        "rank": 1
+      },
+      {
+        "name": "HANDBALL CLUB SENASSAIS",
+        "club": "HANDBALL CLUB SENASSAIS",
+        "rank": 1
+      },
+      {
+        "name": "CS MARSEILLE PROVENCE HB",
+        "club": "CS MARSEILLE PROVENCE HB",
+        "rank": 1
+      },
+      {
+        "name": "CAUZ HANDBALL",
+        "club": "CAUZ HANDBALL",
+        "rank": 1
+      }
+    ],
+    "pool_name": "Poule B"
+  },
+  {
+    "pool_id": "poule-190939",
+    "championship": "2eme-division-masculine-territoriale-32515",
+    "territory": "o-comite-des-bouches-du-rhone-43",
+    "level": "departemental",
+    "title": "Classement - 2EME DIVISION MASCULINE TERRITORIALE",
+    "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/departemental/2eme-division-masculine-territoriale-32515/poule-190939/classements/",
+    "teams": [
+      {
+        "name": "HANDBALL CLUB DE BRIANCON",
+        "club": "HANDBALL CLUB DE BRIANCON",
+        "rank": 1
+      },
+      {
+        "name": "CCS HANDBALL PORT DE BOUC",
+        "club": "CCS HANDBALL PORT DE BOUC",
+        "rank": 1
+      },
+      {
+        "name": "HANDBALL CLUB FOSSEEN",
+        "club": "HANDBALL CLUB FOSSEEN",
+        "rank": 1
+      },
+      {
+        "name": "SALON HANDBALL CLUB PROVENCE",
+        "club": "SALON HANDBALL CLUB PROVENCE",
+        "rank": 1
+      },
+      {
+        "name": "MIRAMAS HANDBALL OUEST PROVENCE 2",
+        "club": "MIRAMAS HANDBALL OUEST PROVENCE 2",
+        "rank": 1
+      }
+    ],
+    "pool_name": "Poule C"
   }
 ]
