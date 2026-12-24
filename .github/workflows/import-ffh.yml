@@ -10,18 +10,36 @@ permissions:
 jobs:
   import:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install requests beautifulsoup4
-      - run: python scripts/import_ffh.py
+      - run: pip install requests beautifulsoup4 playwright
+      - run: playwright install --with-deps chromium
+      - name: Inspect rendered catalogue
+        run: |
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          import json
+          with sync_playwright() as p:
+              browser=p.chromium.launch()
+              page=browser.new_page(locale='fr-FR')
+              responses=[]
+              page.on('response',lambda r: responses.append({'url':r.url,'status':r.status,'type':r.request.resource_type}) if r.request.resource_type in ('xhr','fetch','document') else None)
+              page.goto('https://www.ffhandball.fr/competitions/saison-2026-2027-22/',wait_until='domcontentloaded',timeout=90000)
+              page.wait_for_timeout(12000)
+              html=page.content()
+              open('ffh-rendered.html','w').write(html)
+              print('FINAL URL',page.url)
+              print('BODY',page.locator('body').inner_text()[:18000])
+              print('LINKS',json.dumps(page.locator('a[href]').evaluate_all("(els)=>els.map(e=>({text:e.innerText,url:e.href}))"),ensure_ascii=False)[:30000])
+              print('REQUESTS',json.dumps(responses,ensure_ascii=False)[:30000])
+              browser.close()
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: ffh-import
-          path: |
-            ffh-import-report.json
-            ffh-candidate-data.json
+          name: ffh-diagnostic
+          path: ffh-rendered.html
