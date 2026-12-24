@@ -1,0 +1,32 @@
+name: Review FFHandball pools
+on:
+  push:
+    paths:
+      - 'scripts/review_ffh.py'
+      - '.github/workflows/review-ffh.yml'
+  workflow_dispatch:
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download previous results
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 51614148811 --name ffh-import --dir .
+          gh run download 51633385630 --name ffh-cleaned --dir .
+      - run: pip install playwright beautifulsoup4
+      - run: playwright install --with-deps chromium
+      - run: python scripts/review_ffh.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ffh-reviewed
+          path: |
+            ffh-reviewed-data.json
+            ffh-review-report.json
