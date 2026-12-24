@@ -1,0 +1,32 @@
+name: Merge full FFHandball discovery
+on:
+  push:
+    paths:
+      - 'scripts/merge_full_ffh.py'
+      - '.github/workflows/merge-full-ffh.yml'
+  workflow_dispatch:
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run download 51653445791 --name ffh-full-discovery --dir .
+      - run: python3 scripts/merge_full_ffh.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ffh-merge-report
+          path: ffh-merge-report.json
+      - name: Publish expanded dataset
+        run: |
+          sed -i 's/V1.0.2/V1.0.3/g' index.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ffh-data.json index.html
+          git diff --cached --quiet || git commit -m "Expand Handball Career senior pools V1.0.3"
+          git pull --rebase
+          git push
