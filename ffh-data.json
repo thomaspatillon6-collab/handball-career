@@ -147,7 +147,8 @@
         "club": "HBC VILLEFRANCHE DE LAURAGAIS",
         "rank": 1
       }
-    ]
+    ],
+    "pool_name": "Poule 1"
   },
   {
     "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/national/daikin-starligue-2026-27-32372/poule-190529/classements/",
@@ -8639,5 +8640,507 @@
       }
     ],
     "pool_name": "Poule C"
+  },
+  {
+    "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/national/nationale-3-masculine-2026-2027-32502/poule-190850/classements/",
+    "level": "national",
+    "territory": "National",
+    "championship": "nationale-3-masculine-2026-2027-32502",
+    "pool_id": "poule-190850",
+    "pool_name": "Poule 2",
+    "title": "Classement - NATIONALE 3 MASCULINE 2026-2027",
+    "teams": [
+      {
+        "name": "SEGRE HANDBALL",
+        "club": "SEGRE HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "TERRITOIRE NIORT HB SOUCHEEN",
+        "club": "TERRITOIRE NIORT HB SOUCHEEN",
+        "rank": 1
+      },
+      {
+        "name": "SAINT CYR HANDBALL",
+        "club": "SAINT CYR HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "ENTENTE PLESSEENNE HANDBALL",
+        "club": "ENTENTE PLESSEENNE HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "UNION SPORTIVE DE JOUE LES TOURS HANDBALL",
+        "club": "UNION SPORTIVE DE JOUE LES TOURS HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "CARQUEFOU HB",
+        "club": "CARQUEFOU HB",
+        "rank": 1
+      },
+      {
+        "name": "LAETITIA NANTES HB",
+        "club": "LAETITIA NANTES HB",
+        "rank": 1
+      },
+      {
+        "name": "PLAISIR - LES CLAYES HANDBALL",
+        "club": "PLAISIR - LES CLAYES HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "ENT. SLAM VENDEE HB / LA ROCHE",
+        "club": "ENT. SLAM VENDEE HB / LA ROCHE",
+        "rank": 1
+      },
+      {
+        "name": "GRAND POITIERS HANDBALL 86",
+        "club": "GRAND POITIERS HANDBALL 86",
+        "rank": 1
+      },
+      {
+        "name": "LA FERRIERE VENDEE HANDBALL",
+        "club": "LA FERRIERE VENDEE HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "RACC NANTES",
+        "club": "RACC NANTES",
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "source": "https://www.estrepublicain.fr/sport/equipe/handball/national-nationale-3-masculine-poule-3",
+    "level": "national",
+    "territory": "National",
+    "championship": "nationale-3-masculine-2026-2027-32502",
+    "pool_id": "poule-900003",
+    "pool_name": "Poule 3",
+    "title": "Classement - NATIONALE 3 MASCULINE 2026-2027",
+    "teams": [
+      {
+        "name": "A.S.L.CHEMIN VERT",
+        "club": "A.S.L.CHEMIN VERT",
+        "rank": 1
+      },
+      {
+        "name": "AL LOUDEAC HB",
+        "club": "AL LOUDEAC HB",
+        "rank": 1
+      },
+      {
+        "name": "AS CHANTEPIE HANDBALL",
+        "club": "AS CHANTEPIE HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "CERCLE PAUL BERT RENNES HB",
+        "club": "CERCLE PAUL BERT RENNES HB",
+        "rank": 1
+      },
+      {
+        "name": "E.S. FALAISIENNE HB CALVADOS",
+        "club": "E.S. FALAISIENNE HB CALVADOS",
+        "rank": 1
+      },
+      {
+        "name": "ELORN HANDBALL",
+        "club": "ELORN HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "ENT. LE BOURGET / AULNAY",
+        "club": "ENT. LE BOURGET / AULNAY",
+        "rank": 1
+      },
+      {
+        "name": "HENNEBONT-LOCHRIST HB 2",
+        "club": "HENNEBONT-LOCHRIST HB",
+        "rank": 2
+      },
+      {
+        "name": "MAROLLES HANDBALL",
+        "club": "MAROLLES HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "MASSY ESSONNE HB",
+        "club": "MASSY ESSONNE HB",
+        "rank": 1
+      },
+      {
+        "name": "PONT DE L'IROISE HANDBALL",
+        "club": "PONT DE L'IROISE HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "USM BLAINVILLAISE HB",
+        "club": "USM BLAINVILLAISE HB",
+        "rank": 1
+      }
+    ],
+    "local_pool_identifier": true
+  },
+  {
+    "source": "https://hbs78.fr/equipes/019f6afe-3bda-7b0e-b619-1752acc12b92",
+    "level": "national",
+    "territory": "National",
+    "championship": "nationale-3-masculine-2026-2027-32502",
+    "pool_id": "poule-900004",
+    "pool_name": "Poule 4",
+    "title": "Classement - NATIONALE 3 MASCULINE 2026-2027",
+    "teams": [
+      {
+        "name": "STADE DE VANVES",
+        "club": "STADE DE VANVES",
+        "rank": 1
+      },
+      {
+        "name": "MONTREUIL HB",
+        "club": "MONTREUIL HB",
+        "rank": 1
+      },
+      {
+        "name": "PARIS SPORT CLUB",
+        "club": "PARIS SPORT CLUB",
+        "rank": 1
+      },
+      {
+        "name": "VALENCIENNES HANDBALL",
+        "club": "VALENCIENNES HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "FB2M HANDBALL",
+        "club": "FB2M HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "HB BOUCLE-DE-SEINE 78",
+        "club": "HB BOUCLE-DE-SEINE 78",
+        "rank": 1
+      },
+      {
+        "name": "ROUEN HANDBALL",
+        "club": "ROUEN HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "MELANTOIS HB",
+        "club": "MELANTOIS HB",
+        "rank": 1
+      },
+      {
+        "name": "MARCQ HB",
+        "club": "MARCQ HB",
+        "rank": 1
+      },
+      {
+        "name": "CLUB LAIC OMNISPORT WAHAGNIES",
+        "club": "CLUB LAIC OMNISPORT WAHAGNIES",
+        "rank": 1
+      },
+      {
+        "name": "ENT. SAINT-SEBASTIEN SPORTS HB",
+        "club": "ENT. SAINT-SEBASTIEN SPORTS HB",
+        "rank": 1
+      },
+      {
+        "name": "GRAVELINES USHB",
+        "club": "GRAVELINES USHB",
+        "rank": 1
+      }
+    ],
+    "local_pool_identifier": true
+  },
+  {
+    "source": "https://scorenco.com/hand/competitions/nationale-3-masculine-2026-2027-poule-5-n3m-qmaf",
+    "level": "national",
+    "territory": "National",
+    "championship": "nationale-3-masculine-2026-2027-32502",
+    "pool_id": "poule-900005",
+    "pool_name": "Poule 5",
+    "title": "Classement - NATIONALE 3 MASCULINE 2026-2027",
+    "teams": [
+      {
+        "name": "HBC GIEN LOIRET",
+        "club": "HBC GIEN LOIRET",
+        "rank": 1
+      },
+      {
+        "name": "HANDBALL CLUB SERRIS VAL D'EUROPE",
+        "club": "HANDBALL CLUB SERRIS VAL D'EUROPE",
+        "rank": 1
+      },
+      {
+        "name": "BEAUVAIS O.U.C",
+        "club": "BEAUVAIS O.U.C",
+        "rank": 1
+      },
+      {
+        "name": "CSM SULLY SUR LOIRE HB",
+        "club": "CSM SULLY SUR LOIRE HB",
+        "rank": 1
+      },
+      {
+        "name": "MONTFERMEIL HANDBALL",
+        "club": "MONTFERMEIL HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "AS ST BRICE 2",
+        "club": "AS ST BRICE",
+        "rank": 2
+      },
+      {
+        "name": "HOMECOURT HANDBALL",
+        "club": "HOMECOURT HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "US PALAISEAU HANDBALL",
+        "club": "US PALAISEAU HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "AMIENS HANDBALL CLUB",
+        "club": "AMIENS HANDBALL CLUB",
+        "rank": 1
+      },
+      {
+        "name": "RC EPERNAY HB",
+        "club": "RC EPERNAY HB",
+        "rank": 1
+      },
+      {
+        "name": "VILLIERS ETUDIANTS CLUB HANDBALL",
+        "club": "VILLIERS ETUDIANTS CLUB HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "UNION SPORTIVE MUNICIPALE DE MONTARGIS HANDBALL",
+        "club": "UNION SPORTIVE MUNICIPALE DE MONTARGIS HANDBALL",
+        "rank": 1
+      }
+    ],
+    "local_pool_identifier": true
+  },
+  {
+    "source": "https://matchkop.com/handball/competition/nationale-3-masculine-2026-2027-handball-2026-2027/poule-10728",
+    "level": "national",
+    "territory": "National",
+    "championship": "nationale-3-masculine-2026-2027-32502",
+    "pool_id": "poule-900006",
+    "pool_name": "Poule 6",
+    "title": "Classement - NATIONALE 3 MASCULINE 2026-2027",
+    "teams": [
+      {
+        "name": "HBC LURE VILLERS",
+        "club": "HBC LURE VILLERS",
+        "rank": 1
+      },
+      {
+        "name": "HBC FRANOIS",
+        "club": "HBC FRANOIS",
+        "rank": 1
+      },
+      {
+        "name": "SARREBOURG MOSELLE SUD HANDBALL",
+        "club": "SARREBOURG MOSELLE SUD HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "HOENHEIM",
+        "club": "HOENHEIM",
+        "rank": 1
+      },
+      {
+        "name": "NANCY METROPOLE HB 2",
+        "club": "NANCY METROPOLE HB",
+        "rank": 2
+      },
+      {
+        "name": "ENTENTE SAONE MAMIROLLE HB",
+        "club": "ENTENTE SAONE MAMIROLLE HB",
+        "rank": 1
+      },
+      {
+        "name": "VAL DE GRAY HB",
+        "club": "VAL DE GRAY HB",
+        "rank": 1
+      },
+      {
+        "name": "HAGUENAU",
+        "club": "HAGUENAU",
+        "rank": 1
+      },
+      {
+        "name": "ILLKIRCH GRAFFENSTADEN",
+        "club": "ILLKIRCH GRAFFENSTADEN",
+        "rank": 1
+      },
+      {
+        "name": "CERCLE SPORTIF VESULIEN HAUTE SAONE",
+        "club": "CERCLE SPORTIF VESULIEN HAUTE SAONE",
+        "rank": 1
+      },
+      {
+        "name": "THIONVILLE MOSELLE HANDBALL",
+        "club": "THIONVILLE MOSELLE HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "E. STRASBOURG SCHILTIGHEIM ALSACE HANDBALL",
+        "club": "E. STRASBOURG SCHILTIGHEIM ALSACE HANDBALL",
+        "rank": 1
+      }
+    ],
+    "local_pool_identifier": true
+  },
+  {
+    "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/national/nationale-3-masculine-2026-2027-32502/poule-190855/classements/",
+    "level": "national",
+    "territory": "National",
+    "championship": "nationale-3-masculine-2026-2027-32502",
+    "pool_id": "poule-190855",
+    "pool_name": "Poule 7",
+    "title": "Classement - NATIONALE 3 MASCULINE 2026-2027",
+    "teams": [
+      {
+        "name": "HANDBALL CLUB COURNON D'AUVERGNE",
+        "club": "HANDBALL CLUB COURNON D'AUVERGNE",
+        "rank": 1
+      },
+      {
+        "name": "HANDBALL CLUB DE LYON",
+        "club": "HANDBALL CLUB DE LYON",
+        "rank": 1
+      },
+      {
+        "name": "HBC LORIOL",
+        "club": "HBC LORIOL",
+        "rank": 1
+      },
+      {
+        "name": "HBC AIX EN SAVOIE",
+        "club": "HBC AIX EN SAVOIE",
+        "rank": 1
+      },
+      {
+        "name": "ST CHAMOND HANDBALL PAYS DU GIER",
+        "club": "ST CHAMOND HANDBALL PAYS DU GIER",
+        "rank": 1
+      },
+      {
+        "name": "ASSOCIATION SPORTIVE HANDBALL CLUB DE CHALON",
+        "club": "ASSOCIATION SPORTIVE HANDBALL CLUB DE CHALON",
+        "rank": 1
+      },
+      {
+        "name": "CALUIRE-RILLIEUX HANDBALL",
+        "club": "CALUIRE-RILLIEUX HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "MENDE GEVAUDAN CLUB HANDBALL",
+        "club": "MENDE GEVAUDAN CLUB HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "US ST-EGREVE HANDBALL",
+        "club": "US ST-EGREVE HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "USO NEVERS HB",
+        "club": "USO NEVERS HB",
+        "rank": 1
+      },
+      {
+        "name": "HANDBALL CLUB ARLESIEN",
+        "club": "HANDBALL CLUB ARLESIEN",
+        "rank": 1
+      },
+      {
+        "name": "HB BOURG LES VALENCE",
+        "club": "HB BOURG LES VALENCE",
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "source": "https://www.estrepublicain.fr/sport/equipe/handball/national-nationale-3-masculine-poule-8",
+    "level": "national",
+    "territory": "National",
+    "championship": "nationale-3-masculine-2026-2027-32502",
+    "pool_id": "poule-900008",
+    "pool_name": "Poule 8",
+    "title": "Classement - NATIONALE 3 MASCULINE 2026-2027",
+    "teams": [
+      {
+        "name": "ASBTP NICE HANDBALL",
+        "club": "ASBTP NICE HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "AVIGNON HANDBALL",
+        "club": "AVIGNON HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "CHATEAUNEUF HANDBALL",
+        "club": "CHATEAUNEUF HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "DRAGUIGNAN VAR HANDBALL",
+        "club": "DRAGUIGNAN VAR HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "FRONTIGNAN THAU HANDBALL N3",
+        "club": "FRONTIGNAN THAU HANDBALL N3",
+        "rank": 1
+      },
+      {
+        "name": "GAP HANDBALL",
+        "club": "GAP HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "HYERES OLYMPIQUE SPORT HANDBALL",
+        "club": "HYERES OLYMPIQUE SPORT HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "JACOU CLAPIERS LE CRES HANDBALL",
+        "club": "JACOU CLAPIERS LE CRES HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "MARTIGUES HANDBALL",
+        "club": "MARTIGUES HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "NARBONNE HANDBALL",
+        "club": "NARBONNE HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "SMUC HANDBALL",
+        "club": "SMUC HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "SUD ACTION MARSEILLE",
+        "club": "SUD ACTION MARSEILLE",
+        "rank": 1
+      }
+    ],
+    "local_pool_identifier": true
   }
 ]
