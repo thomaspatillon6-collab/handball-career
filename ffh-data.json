@@ -77,7 +77,8 @@
         "club": "ASPTT MULHOUSE/RIXHEIM",
         "rank": 1
       }
-    ]
+    ],
+    "pool_name": "Poule 1 – Fédérale"
   },
   {
     "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/national/nationale-3-masculine-2026-2027-32502/poule-190847/classements/",
@@ -398,7 +399,8 @@
         "club": "ASPOM BEGLES HB",
         "rank": 1
       }
-    ]
+    ],
+    "pool_name": "Poule 1"
   },
   {
     "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/prenational-masculin-aura-30496/poule-190151/classements/",
@@ -9142,5 +9144,578 @@
       }
     ],
     "local_pool_identifier": true
+  },
+  {
+    "source": "https://scorenco.com/hand/competitions/nationale-2-masculine-2026-2027-poule-2-n2m-qmav",
+    "level": "national",
+    "territory": "National",
+    "championship": "nationale-2-masculine-2026-2027-32501",
+    "pool_id": "poule-910002",
+    "pool_name": "Poule 2",
+    "title": "Classement - NATIONALE 2 MASCULINE 2026-2027",
+    "local_pool_identifier": true,
+    "teams": [
+      {
+        "name": "C'CHARTRES METROPOLE HANDBALL",
+        "club": "C'CHARTRES METROPOLE HANDBALL",
+        "rank": 2
+      },
+      {
+        "name": "ASA MAISONS ALFORT HB",
+        "club": "ASA MAISONS ALFORT HB",
+        "rank": 1
+      },
+      {
+        "name": "JS CHERBOURG MANCHE HB",
+        "club": "JS CHERBOURG MANCHE HB",
+        "rank": 2
+      },
+      {
+        "name": "SAINT-NAZAIRE HANDBALL",
+        "club": "SAINT-NAZAIRE HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "ST-RENAN SPORTING GUILERS",
+        "club": "ST-RENAN SPORTING GUILERS",
+        "rank": 1
+      },
+      {
+        "name": "GUINGAMP HANDBALL",
+        "club": "GUINGAMP HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "RUEIL ATHLETIC CLUB",
+        "club": "RUEIL ATHLETIC CLUB",
+        "rank": 1
+      },
+      {
+        "name": "AS SAINT MANDE HANDBALL",
+        "club": "AS SAINT MANDE HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "ANGERS SCO HANDBALL",
+        "club": "ANGERS SCO HANDBALL",
+        "rank": 2
+      },
+      {
+        "name": "ST PRYVE OLIVET HANDBALL",
+        "club": "ST PRYVE OLIVET HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "PL GRANVILLE HANDBALL",
+        "club": "PL GRANVILLE HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "CLUB DE LOISIRS TOURLAVILLE",
+        "club": "CLUB DE LOISIRS TOURLAVILLE",
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/national/nationale-2-masculine-2026-2027-32501/poule-190843/classements/",
+    "level": "national",
+    "territory": "National",
+    "championship": "nationale-2-masculine-2026-2027-32501",
+    "pool_id": "poule-190843",
+    "pool_name": "Poule 3",
+    "title": "Classement - NATIONALE 2 MASCULINE 2026-2027",
+    "teams": [
+      {
+        "name": "HB AGGLO. ROISSY PAYS-DE-FRANCE 95",
+        "club": "HB AGGLO. ROISSY PAYS-DE-FRANCE 95",
+        "rank": 1
+      },
+      {
+        "name": "UNION SPORTIVE DREUX VERNOUILLET HANDBALL",
+        "club": "UNION SPORTIVE DREUX VERNOUILLET HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "US LAGNY MONTEVRAIN",
+        "club": "US LAGNY MONTEVRAIN",
+        "rank": 1
+      },
+      {
+        "name": "UNION SPORTIVE ORLEANAISE DE HANDBALL",
+        "club": "UNION SPORTIVE ORLEANAISE DE HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "US CRETEIL",
+        "club": "US CRETEIL",
+        "rank": 2
+      },
+      {
+        "name": "AS NEUILLY EN THELLE",
+        "club": "AS NEUILLY EN THELLE",
+        "rank": 1
+      },
+      {
+        "name": "SMV VERNON - SAINT MARCEL",
+        "club": "SMV VERNON - SAINT MARCEL",
+        "rank": 1
+      },
+      {
+        "name": "STADE VALERIQUAIS HB",
+        "club": "STADE VALERIQUAIS HB",
+        "rank": 1
+      },
+      {
+        "name": "LILLE METROPOLE - HANDBALL CLUB VILLENEUVE D'ASCQ",
+        "club": "LILLE METROPOLE - HANDBALL CLUB VILLENEUVE D'ASCQ",
+        "rank": 1
+      },
+      {
+        "name": "CO WATTRELOSIEN HB",
+        "club": "CO WATTRELOSIEN HB",
+        "rank": 1
+      },
+      {
+        "name": "SO CALAIS HB",
+        "club": "SO CALAIS HB",
+        "rank": 1
+      },
+      {
+        "name": "REVEIL DE NOGENT HB",
+        "club": "REVEIL DE NOGENT HB",
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/national/nationale-2-masculine-2026-2027-32501/poule-190844/classements/",
+    "level": "national",
+    "territory": "National",
+    "championship": "nationale-2-masculine-2026-2027-32501",
+    "pool_id": "poule-190844",
+    "pool_name": "Poule 4",
+    "title": "Classement - NATIONALE 2 MASCULINE 2026-2027",
+    "teams": [
+      {
+        "name": "LEVALLOIS SC",
+        "club": "LEVALLOIS SC",
+        "rank": 1
+      },
+      {
+        "name": "BILLY MONTIGNY",
+        "club": "BILLY MONTIGNY",
+        "rank": 1
+      },
+      {
+        "name": "HBC LIVRY-GARGAN",
+        "club": "HBC LIVRY-GARGAN",
+        "rank": 1
+      },
+      {
+        "name": "ENT. NANCY / VILLERS",
+        "club": "ENT. NANCY / VILLERS",
+        "rank": 1
+      },
+      {
+        "name": "ALC LONGVIC",
+        "club": "ALC LONGVIC",
+        "rank": 1
+      },
+      {
+        "name": "ENT. ELITE AXONAISE HB",
+        "club": "ENT. ELITE AXONAISE HB",
+        "rank": 1
+      },
+      {
+        "name": "CSA KREMLIN-BICETRE",
+        "club": "CSA KREMLIN-BICETRE",
+        "rank": 1
+      },
+      {
+        "name": "PONTAULT-COMBAULT HB",
+        "club": "PONTAULT-COMBAULT HB",
+        "rank": 2
+      },
+      {
+        "name": "ABBEVILLE E A L",
+        "club": "ABBEVILLE E A L",
+        "rank": 1
+      },
+      {
+        "name": "P2H HANDBALL",
+        "club": "P2H HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "SAVIGNY HB 91",
+        "club": "SAVIGNY HB 91",
+        "rank": 1
+      },
+      {
+        "name": "ELITE VAL-D'OISE",
+        "club": "ELITE VAL-D'OISE",
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "source": "https://scorenco.com/hand/competitions/nationale-2-masculine-2026-2027-poule-5-n2m-qmam",
+    "level": "national",
+    "territory": "National",
+    "championship": "nationale-2-masculine-2026-2027-32501",
+    "pool_id": "poule-910005",
+    "pool_name": "Poule 5",
+    "title": "Classement - NATIONALE 2 MASCULINE 2026-2027",
+    "local_pool_identifier": true,
+    "teams": [
+      {
+        "name": "ALSGL HANDBALL",
+        "club": "ALSGL HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "CS BOURGOIN-JALLIEU HB",
+        "club": "CS BOURGOIN-JALLIEU HB",
+        "rank": 1
+      },
+      {
+        "name": "CERNAY WATTWILLER HANDBALL",
+        "club": "CERNAY WATTWILLER HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "GRAND BESANCON DOUBS HANDBALL",
+        "club": "GRAND BESANCON DOUBS HANDBALL",
+        "rank": 2
+      },
+      {
+        "name": "SAINT ETIENNE HANDBALL",
+        "club": "SAINT ETIENNE HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "PLOBSHEIM OLYMPIQUE CLUB",
+        "club": "PLOBSHEIM OLYMPIQUE CLUB",
+        "rank": 1
+      },
+      {
+        "name": "ST PRIEST HANDBALL",
+        "club": "ST PRIEST HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "MARCKOLSHEIM",
+        "club": "MARCKOLSHEIM",
+        "rank": 1
+      },
+      {
+        "name": "VAULX EN VELIN HANDBALL CLUB",
+        "club": "VAULX EN VELIN HANDBALL CLUB",
+        "rank": 1
+      },
+      {
+        "name": "CERCLE LAIQUE MARSANNAY HANDBALL",
+        "club": "CERCLE LAIQUE MARSANNAY HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "DIJON METROPOLE HB",
+        "club": "DIJON METROPOLE HB",
+        "rank": 2
+      },
+      {
+        "name": "PAYS VOIRONNAIS HANDBALL",
+        "club": "PAYS VOIRONNAIS HANDBALL",
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "source": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/national/nationale-2-masculine-2026-2027-32501/poule-190846/classements/",
+    "level": "national",
+    "territory": "National",
+    "championship": "nationale-2-masculine-2026-2027-32501",
+    "pool_id": "poule-190846",
+    "pool_name": "Poule 6",
+    "title": "Classement - NATIONALE 2 MASCULINE 2026-2027",
+    "teams": [
+      {
+        "name": "A.S.MONACO HANDBALL",
+        "club": "A.S.MONACO HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "O. ANTIBES JUAN LES PINS HB",
+        "club": "O. ANTIBES JUAN LES PINS HB",
+        "rank": 1
+      },
+      {
+        "name": "CS MARSEILLE PROVENCE HB",
+        "club": "CS MARSEILLE PROVENCE HB",
+        "rank": 1
+      },
+      {
+        "name": "GRENOBLE SMH METROPOLE ISERE",
+        "club": "GRENOBLE SMH METROPOLE ISERE",
+        "rank": 1
+      },
+      {
+        "name": "MARTIGUES HANDBALL",
+        "club": "MARTIGUES HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "ISTRES PROVENCE HANDBALL",
+        "club": "ISTRES PROVENCE HANDBALL",
+        "rank": 2
+      },
+      {
+        "name": "HANDBALL CORTE",
+        "club": "HANDBALL CORTE",
+        "rank": 1
+      },
+      {
+        "name": "HB GUILHERAND GRANGES",
+        "club": "HB GUILHERAND GRANGES",
+        "rank": 1
+      },
+      {
+        "name": "AGDE HANDBALL",
+        "club": "AGDE HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "H BAGNOLS GARD RHODANIEN",
+        "club": "H BAGNOLS GARD RHODANIEN",
+        "rank": 1
+      },
+      {
+        "name": "LA VALETTE HB",
+        "club": "LA VALETTE HB",
+        "rank": 1
+      },
+      {
+        "name": "VILLENEUVE LOUBET HANDBALL",
+        "club": "VILLENEUVE LOUBET HANDBALL",
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "source": "https://scorenco.com/hand/competitions/nationale-1-masculine-2026-2027-poule-2-n1m-qn47",
+    "level": "national",
+    "territory": "National",
+    "championship": "nationale-1-masculine-2026-2027-32469",
+    "pool_id": "poule-920002",
+    "pool_name": "Poule 2",
+    "title": "Classement - NATIONALE 1 MASCULINE 2026-2027",
+    "local_pool_identifier": true,
+    "teams": [
+      {
+        "name": "HBC NANTES",
+        "club": "HBC NANTES",
+        "rank": 2
+      },
+      {
+        "name": "UNION SUD MAYENNE",
+        "club": "UNION SUD MAYENNE",
+        "rank": 1
+      },
+      {
+        "name": "LIMOGES HAND 87",
+        "club": "LIMOGES HAND 87",
+        "rank": 2
+      },
+      {
+        "name": "DUNKERQUE HANDBALL GRAND LITTORAL",
+        "club": "DUNKERQUE HANDBALL GRAND LITTORAL",
+        "rank": 2
+      },
+      {
+        "name": "HENNEBONT-LOCHRIST HANDBALL",
+        "club": "HENNEBONT-LOCHRIST HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "CESSON RENNES METROPOLE HB",
+        "club": "CESSON RENNES METROPOLE HB",
+        "rank": 2
+      },
+      {
+        "name": "CAEN HANDBALL",
+        "club": "CAEN HANDBALL",
+        "rank": 2
+      },
+      {
+        "name": "LE CHESNAY YVELINES HANDBALL",
+        "club": "LE CHESNAY YVELINES HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "CERCLE PAUL BERT RENNES HB",
+        "club": "CERCLE PAUL BERT RENNES HB",
+        "rank": 1
+      },
+      {
+        "name": "GONFREVILLE HANDBALL",
+        "club": "GONFREVILLE HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "ROUEN HANDBALL",
+        "club": "ROUEN HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "ASSOA HANDBALL",
+        "club": "ASSOA HANDBALL",
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "source": "https://matchkop.com/handball/equipe/chambery-savoie-hb-hommes-2",
+    "level": "national",
+    "territory": "National",
+    "championship": "nationale-1-masculine-2026-2027-32469",
+    "pool_id": "poule-920003",
+    "pool_name": "Poule 3",
+    "title": "Classement - NATIONALE 1 MASCULINE 2026-2027",
+    "local_pool_identifier": true,
+    "teams": [
+      {
+        "name": "SELESTAT ALSACE HANDBALL",
+        "club": "SELESTAT ALSACE HANDBALL",
+        "rank": 2
+      },
+      {
+        "name": "CALUIRE-RILLIEUX HANDBALL",
+        "club": "CALUIRE-RILLIEUX HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "CHAMBERY SAVOIE HB",
+        "club": "CHAMBERY SAVOIE HB",
+        "rank": 2
+      },
+      {
+        "name": "METZ HANDBALL",
+        "club": "METZ HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "US IVRY",
+        "club": "US IVRY",
+        "rank": 2
+      },
+      {
+        "name": "BEAUNE HANDBALL",
+        "club": "BEAUNE HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "ANNECY HANDBALL",
+        "club": "ANNECY HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "AS ST BRICE",
+        "club": "AS ST BRICE",
+        "rank": 1
+      },
+      {
+        "name": "ANNECY CSAV HANDBALL",
+        "club": "ANNECY CSAV HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "VILLEURBANNE HANDBALL ASSOCIATION",
+        "club": "VILLEURBANNE HANDBALL ASSOCIATION",
+        "rank": 1
+      },
+      {
+        "name": "TORCY HB MARNE-LA-VALLEE",
+        "club": "TORCY HB MARNE-LA-VALLEE",
+        "rank": 1
+      },
+      {
+        "name": "VILLEMOMBLE HB",
+        "club": "VILLEMOMBLE HB",
+        "rank": 1
+      }
+    ]
+  },
+  {
+    "source": "https://matchkop.com/handball/equipe/roc-aveyron-hb-hommes",
+    "level": "national",
+    "territory": "National",
+    "championship": "nationale-1-masculine-2026-2027-32469",
+    "pool_id": "poule-920004",
+    "pool_name": "Poule 4",
+    "title": "Classement - NATIONALE 1 MASCULINE 2026-2027",
+    "local_pool_identifier": true,
+    "teams": [
+      {
+        "name": "CAVIGAL NICE SPORTS HANDBALL",
+        "club": "CAVIGAL NICE SPORTS HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "GRAND LIBOURNAIS HANDBALL",
+        "club": "GRAND LIBOURNAIS HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "BILLERE HANDBALL PAU PYRENEES",
+        "club": "BILLERE HANDBALL PAU PYRENEES",
+        "rank": 2
+      },
+      {
+        "name": "GFCA HANDBALL",
+        "club": "GFCA HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "PROVENCE AIX UNIVERSITE CLUB HANDBALL",
+        "club": "PROVENCE AIX UNIVERSITE CLUB HANDBALL",
+        "rank": 2
+      },
+      {
+        "name": "ROC AVEYRON HANDBALL",
+        "club": "ROC AVEYRON HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "USAM NIMES GARD",
+        "club": "USAM NIMES GARD",
+        "rank": 2
+      },
+      {
+        "name": "BRUGES 33 HANDBALL",
+        "club": "BRUGES 33 HANDBALL",
+        "rank": 1
+      },
+      {
+        "name": "SAINT RAPHAEL VHB",
+        "club": "SAINT RAPHAEL VHB",
+        "rank": 2
+      },
+      {
+        "name": "MONTPELLIER HANDBALL",
+        "club": "MONTPELLIER HANDBALL",
+        "rank": 2
+      },
+      {
+        "name": "FENIX TOULOUSE HANDBALL",
+        "club": "FENIX TOULOUSE HANDBALL",
+        "rank": 2
+      },
+      {
+        "name": "U.S. CRAUROISE HANDBALL",
+        "club": "U.S. CRAUROISE HANDBALL",
+        "rank": 1
+      }
+    ]
   }
 ]
